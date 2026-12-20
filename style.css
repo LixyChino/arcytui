@@ -170,3 +170,10 @@ img {
     background: #f1f1f1;
     transition: width 1s linear;
 }
+
+.mainarea {
+    display: block;
+    width: 100vw;
+    height: 100svh;
+    overflow: hidden;
+}
