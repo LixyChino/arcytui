@@ -18,3 +18,9 @@ function startCountdown() {
 
     updateProgress();
 }
+
+document.addEventListener("click", (event) =>{
+    if (event.target.closest("a")) return;
+
+    location.replace("https://m.youtube.com/");
+})
